@@ -1,0 +1,58 @@
+.contact-section {
+  background: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.contact-section .container {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  flex-wrap: wrap; /* Responsive */
+}
+
+.contact-section .card {
+  flex: 1;
+  min-width: 320px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: #32325d40 0px 2px 5px -1px, #0000004d 0px 1px 3px -1px;
+}
+
+.card-title{
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    text-align: left;
+    color: #111;
+}
+
+.contact-card{
+    height: fit-content;
+}
+
+
+.contact-section .form-group {
+  margin-bottom: 15px;
+}
+
+.contact-section label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.contact-section input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+   box-sizing: border-box;
+}
+
+.contact-section textarea {
+  resize: none;
+}

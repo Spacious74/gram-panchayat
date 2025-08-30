@@ -1,0 +1,70 @@
+/* Section styling */
+.gallery-section {
+    background-color: #f9fafb;
+    padding: 3rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.gallery-header {
+    margin-bottom: 1.5rem;
+}
+
+.gallery-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #111827;
+}
+
+.gallery-subtitle {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+/* Card */
+.img-container {
+    width: 20rem;
+    height: auto;
+}
+
+/* Image */
+.gallery-image {
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    border-radius: 12px;
+    overflow: hidden;
+    border: solid 1px #6b7280;
+}
+
+.gallery-image:hover {
+    transform: scale(1.05);
+}
+
+/* ------------ Responsive ------------ */
+@media (min-width: 768px) {
+    .gallery-image {
+        height: 12rem;
+    }
+
+    .gallery-title {
+        font-size: 1.875rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-title {
+        text-align: center;
+        font-size: 1.5rem;
+    }
+
+    .gallery-subtitle {
+        display: none;
+        /* small screen par optional hide */
+    }
+
+    .gallery-header {
+        justify-content: center !important;
+    }
+}

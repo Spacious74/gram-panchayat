@@ -1,0 +1,38 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  border-top: 1px solid #ddd;
+  background: #fff;
+  font-size: 14px;
+  flex-wrap: wrap; /* responsive ke liye */
+}
+
+.footer-left {
+  color: #333;
+}
+
+.footer-right a {
+  margin-left: 15px;
+  font-size: 18px;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.footer-right a:hover {
+  color: #007bff; /* hover effect */
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .footer-right a {
+    margin: 0 10px;
+  }
+}

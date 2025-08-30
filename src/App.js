@@ -1,24 +1,28 @@
-import logo from './logo.svg';
 import './App.css';
+import Navbar from './sections/Navbar/Navbar';
+import HeroSection from './sections/Hero/Hero';
+import About from './sections/About/About';
+import Gallery from './sections/Gallery/Gallery';
+import NewsSection from './sections/News/News';
+import { Members } from './sections/Members/Members';
+import Contact from './sections/Contact/Contact';
+import Footer from './sections/Footer/Footer';
 
 function App() {
+
+  let panchayatName = 'Longewala'
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Navbar panchayatName={panchayatName} />
+      <HeroSection/>
+      <About/>
+      <Gallery/>
+      <NewsSection/>
+      <Members/>
+      <Contact/>
+      <Footer/>
+    </>
   );
 }
 
